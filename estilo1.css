@@ -1,0 +1,140 @@
+body{
+    background-color: #f4f7fb;
+    color: #1f2937;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+}
+
+h1{
+    font-family: 'Trebuchet MS', Arial, sans-serif;
+    font-size: 35px;
+    color: white;
+}
+
+h2{
+    color: #1e3a8a;
+    font-size: 32px;
+}
+
+h3{
+    color: #2563eb;
+    font-size: 24px;
+}
+
+header{
+    background-color: #1e3a8a;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+nav ul{
+    list-style: none;
+    text-align: center;
+    padding: 0;
+}
+
+nav li{
+    display: inline-block;
+    margin: 0 20px;
+}
+
+nav a{
+    text-decoration: none;
+    color: white;
+    font-size: 24px;
+}
+
+nav a:hover{
+    color: #93c5fd;
+}
+
+main{
+    background-color: white;
+    margin: 20px auto;
+    padding: 25px;
+    width: 80%;
+    border-radius: 15px;
+    text-align: center;
+}
+
+p{
+    font-size: 20px;
+    line-height: 1.5;
+}
+
+.estiloespecial{
+    color: #334155;
+    font-size: 24px;
+}
+
+img{
+    width: 600px;
+    max-width: 100%;
+    display: block;
+    margin: 20px auto;
+    border-radius: 15px;
+}
+
+.boton{
+    display: inline-block;
+    background-color: #2563eb;
+    color: white;
+    text-decoration: none;
+    padding: 15px 25px;
+    border-radius: 10px;
+    font-size: 20px;
+}
+
+.boton:hover{
+    background-color: #1e40af;
+}
+
+.lista{
+    font-size: 22px;
+    text-align: left;
+    display: inline-block;
+}
+
+form{
+    width: 60%;
+    margin: auto;
+}
+
+label{
+    display: block;
+    text-align: left;
+    margin-top: 15px;
+    font-size: 18px;
+}
+
+input, textarea{
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #1e3a8a;
+    border-radius: 8px;
+}
+
+textarea{
+    height: 120px;
+}
+
+button{
+    margin-top: 15px;
+    background-color: #2563eb;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+}
+
+footer{
+    background-color: #1e3a8a;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    border-radius: 10px;
+    margin: 20px;
+}
